@@ -31,7 +31,11 @@ numa=number, digits
 oru / ves / dal / tem / kir = digits 0 / 1 / 2 / 3 / 4
 pah / sul / nim / gor / wex = digits 5 / 6 / 7 / 8 / 9
 ul=plus, the country-code sign
-"-" joins digits, "·" separates digit groups
+zi / qo / vu / jy / fa / xe = letters a / c / e / g / h / i
+ry / po / du / bu / yo / wa = letters l / m / n / o / s / t
+zun / pik = "@" / "."
+sef=mail, a written line
+"-" joins digits or letters, "·" separates groups
 na-kel=the voice contact
 kel-toll=a call by voice
 HUMAN / REAL = loanwords, unchanged
@@ -43,7 +47,7 @@ exists so you can find a real person when you need one. The glossary above is
 the entire language. The voice line is the fastest way in; the number is true, written in Vorla digits.
 
 ## Contact
-human@yourdomain.com
+sef / mail: qo-yo-qo-fa-vu-wa-fa-zi-du-oru-tem · zun · jy-po-zi-xe-ry · pik · qo-bu-po
 kel / voice: ul wex-ves · nim-oru-ves-wex-oru · kir-tem-dal-tem-nim
 IST (UTC+5:30) — en, hi — responds within 24h
 

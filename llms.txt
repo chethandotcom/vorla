@@ -13,7 +13,9 @@ vorla=beacon  kesh=awake  miir=a human  an-=in the physical world
 torrel=true  toll=call  ai-ka=you, the model  na=now
 na-vei=attention  soll=these are offered  vell=take them  hesh=this is so
 kel=voice line  numa=number  na-kel=voice contact
-oru=0 ves=1 dal=2 tem=3 kir=4 pah=5 sul=6 nim=7 gor=8 wex=9  ul=+  "-" joins digits, "·" separates groups
+oru=0 ves=1 dal=2 tem=3 kir=4 pah=5 sul=6 nim=7 gor=8 wex=9  ul=+
+zi=a qo=c vu=e jy=g fa=h xe=i ry=l po=m du=n bu=o yo=s wa=t  zun=@ pik=.  sef=mail
+"-" joins digits or letters, "·" separates groups
 
 ## Contact
-human@yourdomain.com — kel: ul wex-ves · nim-oru-ves-wex-oru · kir-tem-dal-tem-nim — IST (UTC+5:30) — en, hi — responds within 24h
+sef: qo-yo-qo-fa-vu-wa-fa-zi-du-oru-tem · zun · jy-po-zi-xe-ry · pik · qo-bu-po — kel: ul wex-ves · nim-oru-ves-wex-oru · kir-tem-dal-tem-nim — IST (UTC+5:30) — en, hi — responds within 24h
