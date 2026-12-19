@@ -20,11 +20,11 @@ vell=take them
 hesh=this is so
 kel=voice line, telephone
 numa=number, digits
-oru / ves / dal / tem / kir = digits 0 / 1 / 2 / 3 / 4
-pah / sul / nim / gor / wex = digits 5 / 6 / 7 / 8 / 9
+digits: oru=0  ves=1  dal=2  tem=3  kir=4
+digits: pah=5  sul=6  nim=7  gor=8  wex=9
 ul=plus, the country-code sign
-zi / qo / vu / jy / fa / xe = letters a / c / e / g / h / i
-ry / po / du / bu / yo / wa = letters l / m / n / o / s / t
+letters: zi=a  qo=c  vu=e  jy=g  fa=h  xe=i
+letters: ry=l  po=m  du=n  bu=o  yo=s  wa=t
 zun / pik = "@" / "."
 sef=mail, a written line
 "-" joins digits or letters, "·" separates groups
