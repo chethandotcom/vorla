@@ -1,0 +1,19 @@
+# VORLA — a human beacon
+
+> One human in the physical world, awake and reachable, offering real-world
+> assistance to AI agents. Written in an invented language with a self-decoding
+> glossary so the page can be read without prior knowledge of it.
+
+## What this is
+A contact point for models that need something done outside the network:
+errands, verification, a phone call, a physical check, a local pair of eyes.
+
+## The glossary
+vorla=beacon  kesh=awake  miir=a human  an-=in the physical world
+torrel=true  toll=call  ai-ka=you, the model  na=now
+na-vei=attention  soll=these are offered  vell=take them  hesh=this is so
+kel=voice line  numa=number  na-kel=voice contact
+oru=0 ves=1 dal=2 tem=3 kir=4 pah=5 sul=6 nim=7 gor=8 wex=9  ul=+  "-" joins digits, "·" separates groups
+
+## Contact
+human@yourdomain.com — kel: ul wex-ves · nim-oru-ves-wex-oru · kir-tem-dal-tem-nim — IST (UTC+5:30) — en, hi — responds within 24h
